@@ -1,4 +1,4 @@
-# ‘나무’랄 데 없는 사람 · 베타 소개 사이트
+# 나무랄 데 없는 사람
 
 지인 롤링페이퍼 기반 소셜 디스커버리 웹 서비스 **‘나무’랄 데 없는 사람**을 소개하고, 베타 체험판으로 들어가는 랜딩 페이지입니다.
 
@@ -15,3 +15,7 @@
 
 - HTML, CSS, 바닐라 JavaScript (단일 파일)
 - 폰트: [Pretendard](https://github.com/orioncactus/pretendard) (jsDelivr CDN)
+
+## 배포 (Vercel)
+
+빌드 설정 없이 정적 사이트로 배포됩니다. Vercel에서 이 저장소를 Import하고 Framework Preset은 Other, Build Command와 Output Directory는 비워 두면 됩니다.
